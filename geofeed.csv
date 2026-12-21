@@ -1,4 +1,4 @@
 # ip_prefix,alpha2code,region,city,postal_code
 192.190.255.0/24,US,US-CA,Murrieta,
 104.194.216.0/23,US,US-CA,Murrieta,
-2606:B2C0::/32
+2606:B2C0::/32,US,US-CA,Murrieta,
